@@ -11,21 +11,21 @@ If you do not have a link yet, leave that section as an empty list: []
 */
 
 const studentProfile = {
-  name: "Your Name",
+  name: "Brianna Ponce",
 
   tagline: "DREAM-High Scholar | Computational Biology Portfolio",
 
-  bio: "Write a short paragraph about yourself here. You might include your scientific interests, what you hope to learn in DREAM-High, and something you are excited to explore in computational biology.",
+  bio: "I am a highschool student with a growing interest in biology and how technology can be used to solve real-life problems especilly those regarding our health. Through the DREAM-high program I hope to gain hands-on experience with data and learn how to use bioinformatics for research, especially in Cancer.",
 
   /*
-  Optional photo:
+  Optional photo: 
   1. Upload a photo file to this GitHub repository.
   2. Rename it profile.jpg.
   3. Change the line below to: photo: "profile.jpg"
 
   If you do not want to use a photo, leave this as an empty string.
   */
-  photo: "",
+  photo: "profile.jpeg",
 
   contact: "Contact information available upon request.",
 
@@ -39,11 +39,11 @@ const studentProfile = {
   rpubs: [
     {
       title: "Introduction to R",
-      url: "https://rpubs.com/"
+      url: "https://rpubs.com/briannap316/1448650"
     },
     {
       title: "Finding Patterns with Heatmaps",
-      url: "https://rpubs.com/"
+      url: "https://rpubs.com/briannap316/1448659"
     }
   ],
 
@@ -65,7 +65,7 @@ const studentProfile = {
   github: [
     {
       title: "My GitHub Profile",
-      url: "https://github.com/"
+      url: "https://github.com/briannaponce"
     }
   ]
 };
